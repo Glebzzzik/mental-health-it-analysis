@@ -1,0 +1,8 @@
+Этап обработки,Входной файл,Выходной файл,Наблюдений,Признаков,"Размер, KB","Потери, %"
+Исходный набор данных,data/raw/survey.csv,data/raw/survey.csv,1259,27,1744.0,–
+Удаление признаков,data/raw/survey.csv,data/interim/01_drop_irrelevant_columns.csv,1259,21,1334.7,0.0
+Отбор по странам,data/interim/01_drop_irrelevant_columns.csv,data/interim/02_filter_countries.csv,936,21,1002.1,25.7
+Отбор по возрасту,data/interim/02_filter_countries.csv,data/interim/03_filter_age.csv,899,21,962.5,4.0
+Обработка признака Gender,data/interim/03_filter_age.csv,data/interim/04_normalize_gender.csv,723,21,774.2,19.6
+Обработка пропущенных значений,data/interim/04_normalize_gender.csv,data/interim/05_fill_missing_values.csv,723,21,778.1,0.0
+Удаление дубликатов,data/interim/05_fill_missing_values.csv,data/processed/mental_health_clean.csv,722,21,777.1,0.1
